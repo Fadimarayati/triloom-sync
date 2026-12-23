@@ -185,6 +185,44 @@ p {
   margin-bottom: 0;
 }
 
+/* Editorial sketch gallery */
+.sketch-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 28px;
+}
+
+.sketch-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: #ffffff;
+  padding: 14px 16px 16px;
+}
+
+.sketch-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #ffffff;
+  margin-bottom: 12px;
+}
+
+.sketch-card figcaption h3 {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 0.96rem;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+
+.sketch-card figcaption p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
 /* Feature grid */
 .feature-grid {
   display: grid;
@@ -342,6 +380,7 @@ footer a:hover {
     font-size: 1.85rem;
   }
 
+  .sketch-grid,
   .feature-grid,
   .two-col {
     grid-template-columns: 1fr;
