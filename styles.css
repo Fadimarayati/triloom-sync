@@ -281,6 +281,11 @@ td.highlight {
   background: #ffffff;
 }
 
+.card-featured {
+  border: 1.5px solid #000000;
+  background: #f5f9ff;
+}
+
 .card h3 {
   font-family: var(--font-mono);
   font-weight: 400;
